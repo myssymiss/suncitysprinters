@@ -1,627 +1,1714 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sun City Sprinters | Sponsorship</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <script src="https://cdn.tailwindcss.com"></script>
+<title>Sun City Sprinters | Community Partnerships</title>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            primary: '#ec4899',
-            lightpink: '#fbcfe8',
-            gold: '#fbbf24',
-            silver: '#9ca3af',
-            bronze: '#c08457'
-          },
-          fontFamily: {
-            heading: ['"Bebas Neue"', 'system-ui'],
-            body: ['Poppins', 'system-ui']
-          }
-        }
-      }
-    }
-  </script>
+<style>
 
-  <style>
-    body { font-family: Poppins, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
-    .font-heading { font-family: "Bebas Neue", system-ui, sans-serif; letter-spacing: 0.02em; }
-    html { scroll-behavior: smooth; }
+:root {
+  --pink: #ec4899;
+  --deep-pink: #be185d;
+  --dark-pink: #831843;
+  --gold: #fbbf24;
+  --ink: #172033;
+  --muted: #596273;
+}
 
-    @keyframes shimmer { 0%{ transform: translateX(-80%);} 100%{ transform: translateX(80%);} }
-    .shimmer-line{
-      position: relative;
-      height: 6px;
-      border-radius: 999px;
-      overflow: hidden;
-      background: rgba(251,191,36,.25);
-    }
-    .shimmer-line::after{
-      content:"";
-      position:absolute;
-      inset:0;
-      transform: translateX(-70%);
-      background: linear-gradient(90deg, transparent, rgba(251,191,36,.95), rgba(236,72,153,.65), transparent);
-      animation: shimmer 2.6s ease-in-out infinite;
-    }
+* {
+  box-sizing: border-box;
+}
 
-    @keyframes glitterMove {
-      0% { transform: translate3d(-2%, -2%, 0) rotate(0deg); }
-      100% { transform: translate3d(2%, 2%, 0) rotate(360deg); }
-    }
-    .sparkle{
-      position: relative;
-      overflow: hidden;
-    }
-    .sparkle::after{
-      content:"";
-      position:absolute;
-      inset:-40%;
-      background:
-        radial-gradient(circle at 20% 25%, rgba(255,255,255,.65) 0 2px, transparent 3px),
-        radial-gradient(circle at 70% 40%, rgba(255,255,255,.45) 0 1.5px, transparent 3px),
-        radial-gradient(circle at 40% 70%, rgba(255,255,255,.55) 0 2px, transparent 3px),
-        radial-gradient(circle at 85% 80%, rgba(255,255,255,.35) 0 1.5px, transparent 3px);
-      opacity:.25;
-      filter: blur(.2px);
-      animation: glitterMove 7s linear infinite;
-      mix-blend-mode: screen;
-      pointer-events:none;
-    }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 120px;
+}
 
-    @keyframes glowPulse {
-      0%,100% { box-shadow: 0 12px 30px rgba(236,72,153,.12); }
-      50%     { box-shadow: 0 18px 46px rgba(251,191,36,.20); }
-    }
-    .glow-pulse { animation: glowPulse 2.8s ease-in-out infinite; }
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  color: var(--ink);
+  background: white;
+  line-height: 1.75;
+}
 
-    .hero-glam{
-      position: relative;
-      overflow: hidden;
-      background:
-        radial-gradient(circle at 15% 20%, rgba(236,72,153,.18), transparent 35%),
-        radial-gradient(circle at 85% 15%, rgba(251,191,36,.20), transparent 38%),
-        linear-gradient(135deg, #fff7fb 0%, #ffffff 45%, #fff8e6 100%);
-    }
+h1, h2, h3, p {
+  margin: 0;
+}
 
-    .glass-card{
-      background: rgba(255,255,255,.78);
-      backdrop-filter: blur(10px);
-      border: 1px solid rgba(236,72,153,.14);
-      box-shadow: 0 18px 55px rgba(236,72,153,.10);
-    }
+h1, h2, h3 {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  letter-spacing: .035em;
+  line-height: 1.1;
+}
 
-    .feature-card{
-      background:
-        radial-gradient(circle at 12% 20%, rgba(236,72,153,.10), transparent 38%),
-        radial-gradient(circle at 88% 18%, rgba(251,191,36,.12), transparent 40%),
-        linear-gradient(135deg, rgba(255,255,255,.98), rgba(255,255,255,.88));
-      border: 1px solid rgba(236,72,153,.14);
-      box-shadow: 0 18px 55px rgba(236,72,153,.10);
-    }
+a {
+  text-decoration: none;
+  color: inherit;
+}
 
-    @media (prefers-reduced-motion: reduce){
-      .shimmer-line::after, .sparkle::after, .glow-pulse { animation: none !important; }
-      html { scroll-behavior: auto; }
-    }
+img {
+  max-width: 100%;
+  display: block;
+}
 
-    @media print {
-      .no-print { display: none !important; }
-      body { background: #fff !important; }
-      .print-card { box-shadow: none !important; border: none !important; }
-      a { text-decoration: none !important; color: #000 !important; }
-      .sparkle::after, .shimmer-line::after, .glow-pulse { animation: none !important; }
-    }
-  </style>
+.container {
+  width: min(1180px, calc(100% - 48px));
+  margin: auto;
+}
+
+section {
+  padding: 80px 0;
+}
+
+.section-heading {
+  max-width: 800px;
+  margin: 0 auto 38px;
+  text-align: center;
+}
+
+.section-heading h2 {
+  font-size: clamp(40px, 5vw, 62px);
+  color: var(--deep-pink);
+}
+
+.section-heading p {
+  margin-top: 14px;
+  color: var(--muted);
+}
+
+.eyebrow {
+  display: block;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .25em;
+  text-transform: uppercase;
+  color: var(--deep-pink);
+  margin-bottom: 14px;
+}
+
+.gold-line {
+  width: 90px;
+  height: 4px;
+  border-radius: 10px;
+  background: linear-gradient(90deg, var(--pink), var(--gold));
+  margin: 24px auto;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 26px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 700;
+  border: 1px solid transparent;
+  transition: transform .2s ease;
+}
+
+.button:hover {
+  transform: translateY(-3px);
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #a16207;
+  outline-offset: 4px;
+}
+
+.button-gold {
+  background: linear-gradient(110deg, #ffe28a, #fbbf24);
+  color: #702044;
+  box-shadow: 0 8px 25px rgba(251,191,36,.25);
+}
+
+.button-pink {
+  background: var(--deep-pink);
+  color: white;
+}
+
+.button-outline {
+  border: 1.5px solid var(--deep-pink);
+  color: var(--deep-pink);
+  background: white;
+}
+
+
+/* ==============================
+   HEADER
+============================== */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #ec4899;
+  color: white;
+  border-bottom: 3px solid var(--gold);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 14px 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.brand img {
+  width: 54px;
+  height: 54px;
+  object-fit: contain;
+  background: white;
+  border: 3px solid var(--gold);
+  border-radius: 15px;
+}
+
+.brand-name {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 29px;
+  line-height: 1;
+}
+
+.brand-subtitle {
+  font-size: 10px;
+  font-weight: 600;
+  margin-top: 5px;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.header-back {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.print-button {
+  border: none;
+  border-radius: 999px;
+  padding: 10px 18px;
+  background: var(--gold);
+  color: #702044;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+
+/* ==============================
+   HERO
+============================== */
+
+.partner-hero {
+  padding: 90px 0 75px;
+  text-align: center;
+  background:
+    radial-gradient(circle at 10% 10%,
+    rgba(236,72,153,.18), transparent 35%),
+    radial-gradient(circle at 90% 20%,
+    rgba(251,191,36,.22), transparent 38%),
+    linear-gradient(135deg, #fff2f8, #ffffff 55%, #fff8e7);
+}
+
+.partner-hero h1 {
+  font-size: clamp(55px, 8vw, 105px);
+  color: var(--deep-pink);
+}
+
+.partner-hero h1 span {
+  display: block;
+  font-size: .65em;
+  color: var(--ink);
+  margin-top: 8px;
+}
+
+.hero-copy {
+  max-width: 760px;
+  margin: 24px auto 0;
+  font-size: 17px;
+  color: var(--muted);
+}
+
+.voluntary-note {
+  max-width: 790px;
+  margin: 30px auto 0;
+  padding: 20px 25px;
+  border: 1px solid #f5b5d4;
+  border-radius: 15px;
+  background: rgba(255,255,255,.85);
+  color: var(--dark-pink);
+  font-size: 14px;
+}
+
+.voluntary-note strong {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 16px;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+
+/* ==============================
+   COMMUNITY IMPACT
+============================== */
+
+.impact-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  max-width: 900px;
+  margin: 0 auto 45px;
+  text-align: center;
+}
+
+.stat {
+  padding: 15px 20px;
+}
+
+.stat + .stat {
+  border-left: 1px solid #f3c7dc;
+}
+
+.stat-number {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: clamp(55px, 7vw, 85px);
+  color: var(--deep-pink);
+  line-height: 1;
+}
+
+.stat-label {
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: 9px;
+  color: var(--muted);
+}
+
+.impact-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.impact-card {
+  padding: 27px 23px;
+  border: 1px solid #f5d5e5;
+  border-radius: 20px;
+  background: linear-gradient(145deg, #fff7fb, #ffffff);
+}
+
+.impact-icon {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  background: #fce7f3;
+  color: var(--deep-pink);
+  border-radius: 50%;
+  font-size: 22px;
+  margin-bottom: 18px;
+}
+
+.impact-card h3 {
+  font-size: 28px;
+  color: var(--dark-pink);
+  margin-bottom: 12px;
+}
+
+.impact-card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+
+/* ==============================
+   COMMUNITY CHAMPIONS
+============================== */
+
+.champions-section {
+  background: linear-gradient(135deg, #fff8e6, #fffdf8);
+  border-top: 1px solid #f6e8c7;
+  border-bottom: 1px solid #f6e8c7;
+}
+
+.champions-section .section-heading h2 {
+  color: #946200;
+}
+
+.featured-sponsor {
+  max-width: 1000px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: 40px;
+  align-items: center;
+  padding: 40px;
+  border: 1.5px solid #e6bd58;
+  border-radius: 26px;
+  background: white;
+  box-shadow: 0 15px 40px rgba(125,87,15,.07);
+}
+
+.sponsor-logo {
+  background: white;
+  border: 1px solid #f3e6c6;
+  padding: 20px;
+  border-radius: 20px;
+}
+
+.sponsor-logo img {
+  width: 100%;
+  height: 190px;
+  object-fit: contain;
+}
+
+.sponsor-level {
+  display: inline-block;
+  color: #805500;
+  background: #fff1c4;
+  border-radius: 999px;
+  padding: 6px 16px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.featured-sponsor h3 {
+  font-size: clamp(34px, 4vw, 48px);
+  color: var(--deep-pink);
+}
+
+.sponsor-tagline {
+  font-size: 12px;
+  letter-spacing: .15em;
+  font-weight: 700;
+  color: #946200;
+  margin-top: 10px;
+}
+
+.sponsor-description {
+  font-size: 15px;
+  color: var(--muted);
+  margin-top: 18px;
+}
+
+.sponsor-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 23px;
+}
+
+
+/* ==============================
+   SPONSORSHIP TIERS
+============================== */
+
+.tier-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+  align-items: stretch;
+}
+
+.tier-card {
+  display: flex;
+  flex-direction: column;
+  padding: 30px 23px;
+  border: 1.5px solid;
+  border-radius: 23px;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.tier-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(23,32,51,.09);
+}
+
+.tier-platinum {
+  background: linear-gradient(145deg, #eeeaf5, #ffffff);
+  border-color: #b1a4c5;
+  --tier-color: #66577f;
+}
+
+.tier-gold {
+  background: linear-gradient(145deg, #fff0c5, #fffdf6);
+  border-color: #e6b63e;
+  --tier-color: #8b6008;
+}
+
+.tier-silver {
+  background: linear-gradient(145deg, #e9edf2, #ffffff);
+  border-color: #b7bec8;
+  --tier-color: #596473;
+}
+
+.tier-bronze {
+  background: linear-gradient(145deg, #fce6d3, #fffaf5);
+  border-color: #c08457;
+  --tier-color: #975b35;
+}
+
+.tier-name {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 34px;
+  color: var(--tier-color);
+  text-align: center;
+  letter-spacing: .07em;
+}
+
+.tier-price {
+  font-size: 42px;
+  font-weight: 800;
+  text-align: center;
+  line-height: 1.2;
+  margin-top: 12px;
+}
+
+.tier-caption {
+  text-align: center;
+  color: var(--muted);
+  font-size: 11px;
+  margin-top: 6px;
+}
+
+.tier-divider {
+  height: 1px;
+  background: var(--tier-color);
+  opacity: .3;
+  margin: 24px 0;
+}
+
+.tier-benefits {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 25px;
+}
+
+.tier-benefits li {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  font-size: 13px;
+  line-height: 1.7;
+  margin-bottom: 13px;
+}
+
+.tier-benefits li::before {
+  content: "✓";
+  color: var(--tier-color);
+  font-weight: 800;
+}
+
+.tier-button {
+  display: block;
+  margin-top: auto;
+  padding: 12px 10px;
+  border: 1px solid var(--tier-color);
+  color: var(--tier-color);
+  border-radius: 999px;
+  background: rgba(255,255,255,.7);
+  text-align: center;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.tier-button:hover {
+  background: var(--tier-color);
+  color: white;
+}
+
+.tier-note {
+  max-width: 800px;
+  margin: 30px auto 0;
+  text-align: center;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+
+/* ==============================
+   OTHER WAYS TO SUPPORT
+============================== */
+
+.other-support {
+  background: linear-gradient(135deg, #fff1f7, #fff9f1);
+}
+
+.support-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.support-card {
+  background: rgba(255,255,255,.85);
+  border: 1px solid #f5d3e3;
+  border-radius: 22px;
+  padding: 32px 25px;
+  text-align: center;
+}
+
+.support-symbol {
+  color: var(--deep-pink);
+  font-size: 36px;
+  line-height: 1;
+  margin-bottom: 18px;
+}
+
+.support-card h3 {
+  font-size: 30px;
+  color: var(--dark-pink);
+  margin-bottom: 14px;
+}
+
+.support-card p {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+
+/* ==============================
+   HOW TO BECOME A PARTNER
+============================== */
+
+.partner-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px;
+  max-width: 1000px;
+  margin: auto;
+  text-align: center;
+}
+
+.partner-step {
+  padding: 10px 15px;
+}
+
+.step-number {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background: #fce7f3;
+  color: var(--deep-pink);
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.partner-step h3 {
+  color: var(--dark-pink);
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.partner-step p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+
+/* ==============================
+   CONTACT
+============================== */
+
+.contact-section {
+  padding: 75px 0;
+  background:
+    radial-gradient(circle at 10% 10%,
+    rgba(255,215,107,.2), transparent 35%),
+    linear-gradient(125deg, #831843, #be185d 55%, #db2777);
+  color: white;
+  text-align: center;
+}
+
+.contact-section .eyebrow {
+  color: #ffe08a;
+}
+
+.contact-section h2 {
+  font-size: clamp(44px, 6vw, 72px);
+  color: white;
+}
+
+.contact-section h2 span {
+  display: block;
+  color: #ffe08a;
+}
+
+.contact-intro {
+  max-width: 690px;
+  margin: 22px auto 0;
+  font-size: 16px;
+  color: #fff2f8;
+}
+
+.contact-details {
+  margin: 30px auto;
+}
+
+.contact-details strong {
+  display: block;
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.contact-details a {
+  display: block;
+  width: fit-content;
+  margin: 4px auto;
+  color: white;
+  overflow-wrap: anywhere;
+}
+
+.contact-details a:hover {
+  text-decoration: underline;
+}
+
+.contact-outline {
+  border: 1px solid white;
+  color: white;
+  background: transparent;
+}
+
+
+/* ==============================
+   NONPROFIT & FOOTER
+============================== */
+
+.nonprofit-section {
+  padding: 35px 0;
+  background: #fffafc;
+}
+
+.nonprofit-details {
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.9;
+}
+
+.nonprofit-details strong {
+  color: var(--dark-pink);
+}
+
+.nonprofit-details p + p {
+  margin-top: 10px;
+}
+
+.site-footer {
+  padding: 24px 0;
+  border-top: 1px solid #f3d6e4;
+  background: white;
+  color: var(--muted);
+  text-align: center;
+  font-size: 12px;
+}
+
+
+/* ==============================
+   MOBILE RESPONSIVENESS
+============================== */
+
+@media (max-width: 1000px) {
+
+  .tier-grid,
+  .impact-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .featured-sponsor {
+    grid-template-columns: 190px minmax(0, 1fr);
+    gap: 28px;
+    padding: 30px;
+  }
+
+}
+
+@media (max-width: 700px) {
+
+  .container {
+    width: calc(100% - 36px);
+  }
+
+  section {
+    padding: 52px 0;
+  }
+
+  .partner-hero {
+    padding: 60px 0 50px;
+  }
+
+  .header-inner {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .brand-name {
+    font-size: 24px;
+  }
+
+  .brand img {
+    width: 43px;
+    height: 43px;
+  }
+
+  .header-actions {
+    margin-left: auto;
+  }
+
+  .header-back {
+    font-size: 11px;
+  }
+
+  .print-button {
+    font-size: 10px;
+    padding: 8px 12px;
+  }
+
+  html {
+    scroll-padding-top: 145px;
+  }
+
+  .impact-grid,
+  .support-grid,
+  .partner-steps {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .stat {
+    padding: 10px 7px;
+  }
+
+  .stat-number {
+    font-size: 48px;
+  }
+
+  .stat-label {
+    font-size: 10px;
+  }
+
+  .featured-sponsor {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 25px;
+  }
+
+  .sponsor-logo {
+    max-width: 210px;
+    width: 100%;
+    margin: auto;
+  }
+
+  .sponsor-logo img {
+    height: 155px;
+  }
+
+  .sponsor-links {
+    justify-content: center;
+  }
+
+  .tier-grid {
+    gap: 15px;
+  }
+
+  .tier-card {
+    padding: 23px 16px;
+  }
+
+  .tier-price {
+    font-size: 32px;
+  }
+
+  .contact-section {
+    padding: 55px 0;
+  }
+
+}
+
+@media (max-width: 430px) {
+
+  .tier-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tier-card {
+    padding: 28px;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  * {
+    transition: none !important;
+  }
+
+}
+
+
+/* ==============================
+   PRINT / SAVE PDF
+============================== */
+
+@media print {
+
+  @page {
+    margin: 14mm;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: white !important;
+    font-size: 11px;
+  }
+
+  .container {
+    width: 100%;
+  }
+
+  section,
+  .partner-hero,
+  .contact-section {
+    padding: 25px 0;
+  }
+
+  .section-heading h2 {
+    font-size: 34px;
+  }
+
+  .partner-hero h1 {
+    font-size: 48px;
+  }
+
+  .impact-grid,
+  .tier-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .support-grid,
+  .partner-steps {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .tier-card,
+  .impact-card,
+  .support-card,
+  .featured-sponsor,
+  .partner-step {
+    break-inside: avoid;
+    box-shadow: none;
+  }
+
+  .contact-section {
+    background: white !important;
+    color: #172033 !important;
+  }
+
+  .contact-section h2,
+  .contact-section h2 span,
+  .contact-section .eyebrow,
+  .contact-section p,
+  .contact-section a {
+    color: #172033 !important;
+  }
+
+  h2, h3 {
+    break-after: avoid;
+  }
+
+  * {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+}
+
+</style>
 </head>
 
-<body class="bg-gray-50 text-gray-900 font-body">
+<body>
 
-  <header class="no-print sticky top-0 z-50 bg-primary text-white border-b border-white/20">
-    <div class="max-w-6xl mx-auto px-5 py-3 flex items-center justify-between gap-4">
-      <div class="flex items-center gap-3">
-        <img
-          src="./IMG_6204.jpeg"
-          alt="Sun City Sprinters Logo"
-          class="h-12 w-12 rounded-2xl object-contain bg-white border-4 border-gold shadow"
-        />
-        <div class="leading-tight">
-          <p class="font-heading text-3xl leading-none">Sun City Sprinters</p>
-          <p class="text-xs text-white/90 font-semibold">El Paso, Texas • 501(c)(3) Nonprofit</p>
+
+<!-- HEADER -->
+
+<header class="site-header no-print">
+
+  <div class="container header-inner">
+
+    <a href="./index.html" class="brand">
+
+      <img
+        src="./IMG_6204.jpeg"
+        alt="Sun City Sprinters Logo"
+      >
+
+      <div>
+        <div class="brand-name">
+          Sun City Sprinters
+        </div>
+
+        <div class="brand-subtitle">
+          El Paso, Texas • 501(c)(3) Nonprofit
         </div>
       </div>
 
-      <div class="flex items-center gap-2">
-        <a
-          href="./index.html#sponsors"
-          class="hidden sm:inline-flex items-center justify-center px-4 py-2 rounded-2xl font-extrabold shadow hover:scale-105 transition glow-pulse"
-          style="background: linear-gradient(90deg, #fbbf24, #ec4899); color:#111;"
+    </a>
+
+    <div class="header-actions">
+
+      <a href="./index.html#sponsors" class="header-back">
+        ← Back to Website
+      </a>
+
+      <button
+        type="button"
+        onclick="window.print()"
+        class="print-button"
+      >
+        Print / Save PDF
+      </button>
+
+    </div>
+
+  </div>
+
+</header>
+
+
+<main>
+
+
+<!-- HERO -->
+
+<section class="partner-hero">
+
+  <div class="container">
+
+    <span class="eyebrow">
+      2027 Community &amp; Corporate Partnerships
+    </span>
+
+    <h1>
+      Invest In Their Dreams.
+      <span>Become a Community Partner.</span>
+    </h1>
+
+    <div class="gold-line"></div>
+
+    <p class="hero-copy">
+      Together, we can create opportunities, remove financial
+      barriers, and help the next generation of El Paso athletes
+      reach their full potential.
+    </p>
+
+    <p class="hero-copy">
+      Sun City Sprinters is a 501(c)(3) nonprofit youth track
+      and field club dedicated to developing athletes,
+      building confidence, and creating opportunity.
+    </p>
+
+    <div class="voluntary-note">
+
+      <strong>
+        A Note for Our Athletes &amp; Families
+      </strong>
+
+      Sponsorships are entirely voluntary and are intended
+      for businesses, organizations, and individuals who wish
+      to support our mission. These amounts are not registration
+      fees, and sponsorship is not required for athletes or
+      their families to participate in our program.
+
+    </div>
+
+    <div class="actions no-print">
+
+      <a href="#tiers" class="button button-pink">
+        Explore Sponsorship Opportunities
+      </a>
+
+      <a href="#contact" class="button button-outline">
+        Contact Us
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- COMMUNITY IMPACT -->
+
+<section>
+
+  <div class="container">
+
+    <div class="section-heading">
+
+      <span class="eyebrow">
+        Making a Difference
+      </span>
+
+      <h2>Your Support. Their Future.</h2>
+
+      <p>
+        Every contribution helps create meaningful opportunities
+        for young athletes in our community.
+      </p>
+
+    </div>
+
+    <div class="impact-stats">
+
+      <div class="stat">
+        <div class="stat-number">53</div>
+        <div class="stat-label">
+          Youth Athletes<br>
+          November 2026
+        </div>
+      </div>
+
+      <div class="stat">
+        <div class="stat-number">19</div>
+        <div class="stat-label">
+          2026 Junior Olympic<br>
+          National Qualifiers
+        </div>
+      </div>
+
+      <div class="stat">
+        <div class="stat-number">1</div>
+        <div class="stat-label">
+          Community.<br>
+          One Shared Mission.
+        </div>
+      </div>
+
+    </div>
+
+    <div class="impact-grid">
+
+      <article class="impact-card">
+
+        <div class="impact-icon" aria-hidden="true">✦</div>
+
+        <h3>Equipment &amp; Gear</h3>
+
+        <p>
+          Provides access to training equipment, athletic shoes,
+          uniforms, and essential resources for athlete development.
+        </p>
+
+      </article>
+
+      <article class="impact-card">
+
+        <div class="impact-icon" aria-hidden="true">☆</div>
+
+        <h3>Competition Fees</h3>
+
+        <p>
+          Helps reduce the financial burden of meet and event fees,
+          creating more opportunities for athletes to compete.
+        </p>
+
+      </article>
+
+      <article class="impact-card">
+
+        <div class="impact-icon" aria-hidden="true">↗</div>
+
+        <h3>Travel Assistance</h3>
+
+        <p>
+          Supports qualifying athletes on their journey to regional
+          and national championship competitions.
+        </p>
+
+      </article>
+
+      <article class="impact-card">
+
+        <div class="impact-icon" aria-hidden="true">♡</div>
+
+        <h3>Athlete Opportunity</h3>
+
+        <p>
+          Helps remove financial barriers so more young athletes
+          can train, grow, and discover their potential.
+        </p>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- OUR COMMUNITY CHAMPIONS -->
+
+<section class="champions-section" id="partners">
+
+  <div class="container">
+
+    <div class="section-heading">
+
+      <span class="eyebrow">With Gratitude</span>
+
+      <h2>Our Community Champions</h2>
+
+      <p>
+        Celebrating the businesses and organizations that believe
+        in our athletes and invest in the future of our community.
+      </p>
+
+    </div>
+
+    <article class="featured-sponsor">
+
+      <div class="sponsor-logo">
+
+        <img
+          src="./IMG_223300.jpeg"
+          alt="Heroes Roofing and Construction Logo"
         >
-          ← Back to Website
+
+      </div>
+
+      <div>
+
+        <span class="sponsor-level">
+          ✦ Gold Sponsor
+        </span>
+
+        <h3>Heroes Roofing &amp; Construction</h3>
+
+        <p class="sponsor-tagline">
+          ROOFS BUILT TO LAST
+        </p>
+
+        <p class="sponsor-description">
+          We are proud to recognize Heroes Roofing &amp;
+          Construction as one of our first official Gold Sponsors.
+          Their generosity helps create meaningful opportunities
+          for our athletes while strengthening the El Paso community.
+        </p>
+
+        <p class="sponsor-description">
+          Thank you for believing in our mission and investing
+          in the next generation of El Paso athletes.
+        </p>
+
+        <div class="sponsor-links no-print">
+
+          <a
+            href="https://www.heroeseptx.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="button button-gold"
+          >
+            Visit Website
+          </a>
+
+          <a
+            href="https://www.instagram.com/heroes.roofing.construction/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="button button-outline"
+          >
+            Instagram
+          </a>
+
+        </div>
+
+      </div>
+
+    </article>
+
+  </div>
+
+</section>
+
+
+<!-- SPONSORSHIP OPPORTUNITIES -->
+
+<section id="tiers">
+
+  <div class="container">
+
+    <div class="section-heading">
+
+      <span class="eyebrow">
+        Community &amp; Business Partnerships
+      </span>
+
+      <h2>Become a Sponsor</h2>
+
+      <p>
+        Partner with a local nonprofit committed to youth
+        development, athletic excellence, and community impact.
+        Our voluntary sponsorship opportunities offer meaningful
+        recognition for businesses that support our athletes.
+      </p>
+
+    </div>
+
+    <div class="tier-grid">
+
+
+      <!-- PLATINUM -->
+
+      <article class="tier-card tier-platinum" id="platinum">
+
+        <h3 class="tier-name">Platinum</h3>
+
+        <div class="tier-price">$2,000</div>
+
+        <p class="tier-caption">
+          Premier Community Partnership
+        </p>
+
+        <div class="tier-divider"></div>
+
+        <ul class="tier-benefits">
+
+          <li>Premier-level community partnership</li>
+
+          <li>Recognition opportunities tailored to your business</li>
+
+          <li>Contact us to discuss partnership benefits</li>
+
+        </ul>
+
+        <a
+          href="mailto:suncitysprinters@yahoo.com?subject=Platinum%20Sponsorship%20Inquiry"
+          class="tier-button no-print"
+        >
+          Explore Platinum →
         </a>
 
-        <button
-          type="button"
-          onclick="window.print()"
-          class="inline-flex items-center justify-center px-4 py-2 rounded-2xl bg-gold text-black font-extrabold shadow hover:scale-105 transition glow-pulse"
+      </article>
+
+
+      <!-- GOLD -->
+
+      <article class="tier-card tier-gold" id="gold">
+
+        <h3 class="tier-name">Gold</h3>
+
+        <div class="tier-price">$500</div>
+
+        <p class="tier-caption">
+          Gold Community Partnership
+        </p>
+
+        <div class="tier-divider"></div>
+
+        <ul class="tier-benefits">
+
+          <li>Logo on team t-shirts</li>
+
+          <li>Website and social media recognition</li>
+
+          <li>Event banner recognition</li>
+
+          <li>Featured business visibility</li>
+
+        </ul>
+
+        <a
+          href="mailto:suncitysprinters@yahoo.com?subject=Gold%20Sponsorship%20Inquiry"
+          class="tier-button no-print"
         >
-          Print / Save PDF
-        </button>
-      </div>
-    </div>
-  </header>
+          Explore Gold →
+        </a>
 
-  <main class="max-w-6xl mx-auto px-5 py-8">
-    <div class="print-card bg-white rounded-3xl shadow-2xl border border-gray-200 overflow-hidden">
+      </article>
 
-      <!-- HERO -->
-      <section class="hero-glam px-6 md:px-8 py-10 border-b border-gray-200">
-        <div class="grid lg:grid-cols-[1.25fr,.75fr] gap-8 items-center">
-          <div>
-            <p class="uppercase tracking-[0.25em] text-xs font-extrabold text-primary/70">
-              Sponsorship Packet
-            </p>
 
-            <h1 class="font-heading text-5xl md:text-7xl text-primary leading-none mt-3">
-              Partner With
-              <span class="text-gray-900">Sun City Sprinters</span>
-            </h1>
+      <!-- SILVER -->
 
-            <p class="mt-4 text-lg md:text-xl font-semibold text-gray-800 max-w-3xl">
-              Support local youth athletes, strengthen community opportunity, and put your business in front of El Paso families.
-            </p>
+      <article class="tier-card tier-silver" id="silver">
 
-            <p class="mt-4 text-gray-700 leading-relaxed max-w-3xl">
-              Sun City Sprinters is a 501(c)(3) nonprofit youth track and field club committed to building confidence,
-              character, and athletic development. Your sponsorship helps remove barriers for families and creates more
-              opportunities for young athletes to train, compete, and grow.
-            </p>
+        <h3 class="tier-name">Silver</h3>
 
-            <div class="mt-6 max-w-sm shimmer-line"></div>
+        <div class="tier-price">$200</div>
 
-            <div class="mt-7 flex flex-wrap gap-4 no-print">
-              <a
-                href="#tiers"
-                class="inline-flex items-center justify-center px-6 py-3 rounded-2xl font-extrabold shadow hover:scale-105 transition"
-                style="background: linear-gradient(90deg, #fbbf24, #ec4899); color:#111;"
-              >
-                View Sponsorship Tiers
-              </a>
+        <p class="tier-caption">
+          Silver Community Partnership
+        </p>
 
-              <a
-                href="#contact"
-                class="inline-flex items-center justify-center px-6 py-3 rounded-2xl border-2 border-primary text-primary font-extrabold hover:bg-primary hover:text-white transition"
-              >
-                Contact Us
-              </a>
-            </div>
-          </div>
+        <div class="tier-divider"></div>
 
-          <div class="glass-card rounded-3xl p-6 sparkle">
-            <p class="text-xs text-gray-500 font-extrabold uppercase tracking-widest">Quick Facts</p>
+        <ul class="tier-benefits">
 
-            <div class="mt-4 space-y-4">
-              <div>
-                <p class="text-sm text-gray-500 font-bold uppercase tracking-wide">Organization</p>
-                <p class="text-base font-extrabold text-gray-900">Sun City Sprinters</p>
-              </div>
+          <li>Website recognition</li>
 
-              <div>
-                <p class="text-sm text-gray-500 font-bold uppercase tracking-wide">Location</p>
-                <p class="text-base font-extrabold text-gray-900">El Paso, Texas</p>
-              </div>
+          <li>Social media shoutouts</li>
 
-              <div>
-                <p class="text-sm text-gray-500 font-bold uppercase tracking-wide">Status</p>
-                <p class="text-base font-extrabold text-gray-900">501(c)(3) Nonprofit</p>
-              </div>
+          <li>Community partner visibility</li>
 
-              <div>
-                <p class="text-sm text-gray-500 font-bold uppercase tracking-wide">Contact</p>
-                <p class="text-base font-extrabold text-gray-900">Coach Marrissa Cammisa</p>
-                <p class="text-sm text-gray-800">(915) 831-0221</p>
-                <p class="text-sm text-gray-800">suncitysprinters@yahoo.com</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+        </ul>
 
-      <div class="p-6 md:p-8 space-y-10">
+        <a
+          href="mailto:suncitysprinters@yahoo.com?subject=Silver%20Sponsorship%20Inquiry"
+          class="tier-button no-print"
+        >
+          Explore Silver →
+        </a>
 
-        <!-- WHY SPONSOR -->
-        <section>
-          <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4">
-            <div>
-              <h2 class="font-heading text-4xl text-primary">Why Sponsor Sun City Sprinters?</h2>
-              <p class="mt-2 text-gray-700 font-semibold">
-                A partnership that supports athletes and gives your business meaningful local visibility.
-              </p>
-            </div>
-          </div>
+      </article>
 
-          <div class="mt-6 grid md:grid-cols-2 xl:grid-cols-4 gap-5">
-            <div class="feature-card rounded-3xl p-5">
-              <p class="text-sm font-extrabold uppercase tracking-widest text-primary">Community Impact</p>
-              <p class="mt-3 text-gray-800 font-semibold leading-relaxed">
-                Help young athletes gain access to structured coaching, competition, and personal growth through sport.
-              </p>
-            </div>
 
-            <div class="feature-card rounded-3xl p-5">
-              <p class="text-sm font-extrabold uppercase tracking-widest text-primary">Business Visibility</p>
-              <p class="mt-3 text-gray-800 font-semibold leading-relaxed">
-                Put your brand in front of local families through our website, team promotions, and community presence.
-              </p>
-            </div>
+      <!-- BRONZE -->
 
-            <div class="feature-card rounded-3xl p-5">
-              <p class="text-sm font-extrabold uppercase tracking-widest text-primary">Positive Association</p>
-              <p class="mt-3 text-gray-800 font-semibold leading-relaxed">
-                Align your business with youth development, leadership, discipline, and opportunity in El Paso.
-              </p>
-            </div>
+      <article class="tier-card tier-bronze" id="bronze">
 
-            <div class="feature-card rounded-3xl p-5">
-              <p class="text-sm font-extrabold uppercase tracking-widest text-primary">Real Support</p>
-              <p class="mt-3 text-gray-800 font-semibold leading-relaxed">
-                Your sponsorship helps reduce barriers for families and directly supports athlete participation.
-              </p>
-            </div>
-          </div>
-        </section>
+        <h3 class="tier-name">Bronze</h3>
 
-        <!-- FEATURED SPONSOR -->
-        <section>
-          <div class="rounded-[2rem] border-2 border-gold bg-white shadow-xl overflow-hidden">
-            <div class="grid lg:grid-cols-[260px,1fr] gap-8 items-center p-7 md:p-9 bg-gradient-to-br from-gold/15 via-white to-primary/10 sparkle">
-              <div class="flex justify-center">
-                <div class="bg-white rounded-3xl p-4 shadow-xl border border-gold/40">
-                  <img
-                    src="./IMG_223300.jpeg"
-                    alt="Heroes Roofing & Construction logo"
-                    class="w-52 h-52 object-contain mx-auto"
-                  />
-                </div>
-              </div>
+        <div class="tier-price">$100</div>
 
-              <div>
-                <div class="flex flex-wrap items-center gap-3 mb-4">
-                  <span class="inline-flex items-center px-4 py-2 rounded-full bg-gold text-black font-extrabold shadow">
-                    Gold Sponsor
-                  </span>
-                  <span class="inline-flex items-center px-4 py-2 rounded-full bg-primary text-white font-bold shadow">
-                    Featured Sponsor
-                  </span>
-                </div>
+        <p class="tier-caption">
+          Bronze Community Partnership
+        </p>
 
-                <h2 class="font-heading text-4xl md:text-5xl text-primary leading-none tracking-wide">
-                  Heroes Roofing &amp; Construction
-                </h2>
+        <div class="tier-divider"></div>
 
-                <p class="mt-3 text-lg font-extrabold text-gray-900 tracking-wide">
-                  ROOFS BUILT TO LAST
-                </p>
+        <ul class="tier-benefits">
 
-                <p class="mt-4 text-gray-700 leading-relaxed font-medium max-w-3xl">
-                  We’re proud to recognize <strong>Heroes Roofing &amp; Construction</strong> as one of our first official Gold Sponsors.
-                  Known for quality craftsmanship, reliability, and trusted service, they provide roofing solutions built to protect what matters most.
-                </p>
+          <li>Name listed on our website</li>
 
-                <p class="mt-3 text-gray-700 leading-relaxed font-medium max-w-3xl">
-                  Whether you need repairs, replacements, or roofing for new construction, Heroes Roofing &amp; Construction serves our community with care and professionalism.
-                  Their support helps create opportunities for our athletes while also investing back into El Paso families.
-                </p>
+          <li>Community supporter recognition</li>
 
-                <p class="mt-3 font-bold text-primary">
-                  Please take a moment to support them — visit their website and give them a follow on Instagram.
-                </p>
+        </ul>
 
-                <div class="mt-7 flex flex-wrap gap-4 no-print">
-                  <a
-                    href="https://www.heroeseptx.com"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="inline-flex items-center justify-center px-6 py-3 rounded-2xl font-extrabold shadow hover:scale-105 transition"
-                    style="background: linear-gradient(90deg, #fbbf24, #ec4899); color:#111;"
-                  >
-                    Visit Website
-                  </a>
+        <a
+          href="mailto:suncitysprinters@yahoo.com?subject=Bronze%20Sponsorship%20Inquiry"
+          class="tier-button no-print"
+        >
+          Explore Bronze →
+        </a>
 
-                  <a
-                    href="https://www.instagram.com/heroes.roofing.construction/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="inline-flex items-center justify-center px-6 py-3 rounded-2xl font-extrabold border-2 border-primary text-primary hover:bg-primary hover:text-white transition"
-                  >
-                    Instagram
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- WHAT SPONSORSHIP SUPPORTS -->
-        <section>
-          <h2 class="font-heading text-4xl text-primary">What Your Sponsorship Supports</h2>
-          <p class="mt-2 text-gray-700 font-semibold">
-            Every contribution helps create more access and more opportunity for our athletes.
-          </p>
-
-            <div class="rounded-3xl border border-gray-200 bg-gray-50 p-5">
-              <p class="text-sm font-extrabold uppercase tracking-widest text-gray-500">Equipment</p>
-              <p class="mt-3 text-gray-800 font-semibold">Supports training tools and gear used in practice and development.</p>
-            </div>
-
-            <div class="rounded-3xl border border-gray-200 bg-gray-50 p-5">
-              <p class="text-sm font-extrabold uppercase tracking-widest text-gray-500">Travel Support</p>
-              <p class="mt-3 text-gray-800 font-semibold">Helps athletes reach qualifying and championship competitions.</p>
-            </div>
-
-            <div class="rounded-3xl border border-gray-200 bg-gray-50 p-5">
-              <p class="text-sm font-extrabold uppercase tracking-widest text-gray-500">Athlete Opportunity</p>
-              <p class="mt-3 text-gray-800 font-semibold">Creates access, confidence, and growth for youth in our community.</p>
-            </div>
-          </div>
-        </section>
-
-        <!-- Mission & Vision -->
-        <section>
-          <h2 class="font-heading text-4xl text-primary">Our Mission &amp; Vision</h2>
-
-          <div class="mt-4 grid md:grid-cols-2 gap-6">
-            <div class="rounded-3xl border border-gray-200 bg-gray-50 p-6">
-              <p class="uppercase tracking-[0.22em] text-xs font-extrabold text-gray-500">Mission</p>
-              <p class="mt-2 text-gray-800 leading-relaxed font-semibold">
-                To provide comprehensive track and field programs that develop athletes of all skill levels, promote excellence
-                and character, and build a lifelong love for the sport while serving as a positive force in the El Paso community
-                through outreach and mentorship.
-              </p>
-            </div>
-
-            <div class="rounded-3xl border border-gray-200 bg-gray-50 p-6">
-              <p class="uppercase tracking-[0.22em] text-xs font-extrabold text-gray-500">Vision</p>
-              <p class="mt-2 text-gray-800 leading-relaxed font-semibold">
-                We envision a future where young athletes in El Paso have access to structured, supportive, and inspiring track and field
-                opportunities that promote confidence, discipline, teamwork, and leadership—on and off the track.
-              </p>
-            </div>
-          </div>
-        </section>
-
-        <!-- Letter -->
-        <section>
-          <h2 class="font-heading text-4xl text-primary">Sponsorship Letter</h2>
-
-          <div class="mt-4 text-sm md:text-base text-gray-800 leading-relaxed space-y-4">
-            <p>Dear Community Partner,</p>
-
-            <p>
-              Sun City Sprinters is a youth track and field program based in El Paso, Texas. We are proud to be a 501(c)(3) nonprofit
-              organization dedicated to giving young athletes a positive place to train, grow, and build confidence through sport.
-            </p>
-
-            <p>
-              Your sponsorship helps reduce barriers for families by supporting meet fees and event fees, training equipment, and travel assistance
-              when our athletes qualify for championship competitions. With the right support, our kids can compete at a high level while representing
-              El Paso with pride.
-            </p>
-
-            <p>
-              We would be honored to partner with you this season. Sponsorship options are listed below. Every contribution supports youth athletes
-              and strengthens our community.
-            </p>
-
-            <p class="font-semibold">
-              Thank you for considering Sun City Sprinters. We appreciate your support and look forward to partnering with you.
-            </p>
-
-            <p class="mt-6 font-extrabold text-gray-900">
-              Sincerely,<br>
-              Coach Marrissa Cammisa<br>
-              Sun City Sprinters Track Club (501(c)(3))
-            </p>
-          </div>
-        </section>
-
-        <!-- TIER CARDS -->
-        <section id="tiers">
-          <h2 class="font-heading text-4xl text-primary">Sponsorship Tiers</h2>
-          <p class="mt-2 text-gray-600 font-semibold">Tap a tier to jump to full details.</p>
-
-          <div class="mt-5 grid md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
-
-            <a href="#gold" class="sparkle rounded-3xl border-2 border-gold bg-gradient-to-br from-gold/25 to-white shadow-lg overflow-hidden transition hover:-translate-y-2 hover:shadow-2xl">
-              <div class="p-6">
-                <div class="flex items-center justify-between gap-3">
-                  <h3 class="text-xl font-extrabold text-gray-900">Gold Sponsor</h3>
-                  <span class="px-3 py-1 rounded-full bg-gold text-black font-extrabold text-sm">$500</span>
-                </div>
-                <ul class="mt-4 space-y-2 text-sm text-gray-800 font-semibold">
-                  <li>• Logo on team t-shirts</li>
-                  <li>• Website &amp; social media recognition</li>
-                  <li>• Event banners</li>
-                  <li>• Featured business visibility</li>
-                </ul>
-                <div class="mt-5 shimmer-line"></div>
-                <p class="mt-3 font-extrabold text-primary">View Gold Details →</p>
-              </div>
-            </a>
-
-            <a href="#silver" class="sparkle rounded-3xl border-2 border-gray-300 bg-gradient-to-br from-gray-200 to-white shadow-lg overflow-hidden transition hover:-translate-y-2 hover:shadow-2xl">
-              <div class="p-6">
-                <div class="flex items-center justify-between gap-3">
-                  <h3 class="text-xl font-extrabold text-gray-900">Silver Sponsor</h3>
-                  <span class="px-3 py-1 rounded-full bg-gray-300 text-gray-900 font-extrabold text-sm">$200</span>
-                </div>
-                <ul class="mt-4 space-y-2 text-sm text-gray-800 font-semibold">
-                  <li>• Website recognition</li>
-                  <li>• Social media shoutouts</li>
-                  <li>• Community partner visibility</li>
-                </ul>
-                <div class="mt-5 shimmer-line"></div>
-                <p class="mt-3 font-extrabold text-primary">View Silver Details →</p>
-              </div>
-            </a>
-
-            <a href="#bronze" class="sparkle rounded-3xl border-2 border-bronze bg-gradient-to-br from-orange-200/70 to-white shadow-lg overflow-hidden transition hover:-translate-y-2 hover:shadow-2xl">
-              <div class="p-6">
-                <div class="flex items-center justify-between gap-3">
-                  <h3 class="text-xl font-extrabold text-gray-900">Bronze Sponsor</h3>
-                  <span class="px-3 py-1 rounded-full bg-bronze text-white font-extrabold text-sm">$100</span>
-                </div>
-                <ul class="mt-4 space-y-2 text-sm text-gray-800 font-semibold">
-                  <li>• Name listed on website</li>
-                  <li>• Community supporter recognition</li>
-                </ul>
-                <div class="mt-5 shimmer-line"></div>
-                <p class="mt-3 font-extrabold text-primary">View Bronze Details →</p>
-              </div>
-            </a>
-
-          </div>
-        </section>
-
-        <!-- DETAILS -->
-        <section id="gold" class="scroll-mt-24">
-          <div class="sparkle rounded-3xl border-2 border-gold bg-gold/10 p-6 shadow-lg">
-            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
-              <h3 class="font-heading text-3xl text-gray-900">Gold Sponsor</h3>
-              <span class="px-4 py-2 rounded-full bg-gold text-black font-extrabold">$500</span>
-            </div>
-            <p class="mt-3 text-gray-800 font-semibold leading-relaxed">
-              Gold Sponsors help us cover meet fees, event fees, equipment, and key team needs so our athletes can compete with confidence and represent El Paso proudly.
-            </p>
-            <ul class="mt-4 space-y-2 text-gray-800 font-semibold">
-              <li>• Logo on team t-shirts</li>
-              <li>• Website &amp; social media recognition</li>
-              <li>• Event banners</li>
-              <li>• Premium featured business visibility</li>
-            </ul>
-          </div>
-        </section>
-
-        <section id="silver" class="scroll-mt-24">
-          <div class="sparkle rounded-3xl border-2 border-gray-300 bg-gray-50 p-6 shadow-lg">
-            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
-              <h3 class="font-heading text-3xl text-gray-900">Silver Sponsor</h3>
-              <span class="px-4 py-2 rounded-full bg-gray-300 text-gray-900 font-extrabold">$200</span>
-            </div>
-            <p class="mt-3 text-gray-800 font-semibold leading-relaxed">
-              Silver Sponsors support our nonprofit mission by helping keep competition opportunities accessible for youth athletes in our community.
-            </p>
-            <ul class="mt-4 space-y-2 text-gray-800 font-semibold">
-              <li>• Website recognition</li>
-              <li>• Social media shoutouts</li>
-              <li>• Community partner visibility</li>
-            </ul>
-          </div>
-        </section>
-
-        <section id="bronze" class="scroll-mt-24">
-          <div class="sparkle rounded-3xl border-2 border-bronze bg-orange-50 p-6 shadow-lg">
-            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
-              <h3 class="font-heading text-3xl text-gray-900">Bronze Sponsor</h3>
-              <span class="px-4 py-2 rounded-full bg-bronze text-white font-extrabold">$100</span>
-            </div>
-            <p class="mt-3 text-gray-800 font-semibold leading-relaxed">
-              Bronze Sponsors help strengthen our support base and directly contribute to youth development through sport.
-            </p>
-            <ul class="mt-4 space-y-2 text-gray-800 font-semibold">
-              <li>• Name listed on website</li>
-              <li>• Community supporter recognition</li>
-            </ul>
-          </div>
-        </section>
-
-        <!-- HOW TO SPONSOR -->
-        <section class="no-print" id="contact">
-          <h2 class="font-heading text-4xl text-primary">How to Sponsor</h2>
-
-          <div class="mt-4 rounded-3xl border border-gray-200 bg-gray-50 p-6">
-            <ol class="list-decimal pl-5 space-y-2 text-sm md:text-base text-gray-800 font-semibold">
-              <li>Select a sponsorship tier above.</li>
-              <li>Text or email us your business name and logo.</li>
-              <li>We’ll confirm your sponsorship and add your business to our sponsor features.</li>
-              <li>If needed, we can provide a receipt, invoice, or nonprofit documentation.</li>
-            </ol>
-
-            <div class="mt-5 grid sm:grid-cols-2 gap-4 text-sm">
-              <div class="rounded-2xl bg-white border border-gray-200 p-4">
-                <p class="text-gray-500 font-extrabold uppercase tracking-widest text-xs">Contact</p>
-                <p class="mt-2 font-extrabold text-gray-900">Coach Marrissa Cammisa</p>
-                <p class="text-gray-800">(915) 831-0221</p>
-                <p class="text-gray-800">suncitysprinters@yahoo.com</p>
-              </div>
-
-              <div class="rounded-2xl bg-white border border-gray-200 p-4">
-                <p class="text-gray-500 font-extrabold uppercase tracking-widest text-xs">Nonprofit Note</p>
-                <p class="mt-2 text-gray-800 leading-relaxed">
-                  Sun City Sprinters is a 501(c)(3) nonprofit. Sponsorships may be tax-deductible to the extent allowed by law.
-                  A donation receipt can be provided upon request.
-                </p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section>
-          <div class="rounded-3xl bg-gradient-to-r from-primary to-gold text-white p-7 md:p-8">
-            <h2 class="font-heading text-4xl md:text-5xl leading-none text-white">
-              Ready to Sponsor Sun City Sprinters?
-            </h2>
-            <p class="mt-3 max-w-3xl font-semibold text-white/95">
-              Partner with us to support youth athletes, invest in the El Paso community, and showcase your business in a meaningful way.
-            </p>
-
-            <div class="mt-6 flex flex-wrap gap-4 no-print">
-              <a
-                href="mailto:suncitysprinters@yahoo.com"
-                class="inline-flex items-center justify-center px-6 py-3 rounded-2xl bg-white text-primary font-extrabold shadow hover:scale-105 transition"
-              >
-                Email Us
-              </a>
-
-              <a
-                href="./index.html#sponsors"
-                class="inline-flex items-center justify-center px-6 py-3 rounded-2xl border-2 border-white text-white font-extrabold hover:bg-white hover:text-primary transition"
-              >
-                Back to Website
-              </a>
-            </div>
-          </div>
-        </section>
-
-        <div class="rounded-2xl bg-white border border-gray-200 p-4">
-          <p class="text-gray-500 font-extrabold uppercase tracking-widest text-xs">
-            Corporate Sponsors
-          </p>
-
-          <p class="mt-2 text-gray-800 leading-relaxed font-semibold">
-            Businesses requiring formal documentation may request an invoice, W-9, or arrange payment by check or ACH transfer.
-            Please email <span class="font-extrabold">suncitysprinters@yahoo.com</span> to receive documentation and payment instructions.
-          </p>
-        </div>
-
-      </div>
-
-      <div class="px-6 md:px-8 py-5 border-t border-gray-200 bg-white">
-        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2 text-sm text-gray-600">
-          <p><span class="font-extrabold text-gray-900">Sun City Sprinters</span> • El Paso, TX</p>
-          <p>Questions: <span class="font-extrabold text-gray-900">(915) 831-0221</span></p>
-        </div>
-      </div>
+      </article>
 
     </div>
-  </main>
+
+    <p class="tier-note">
+      Every contribution makes a difference, regardless of size.
+      Sponsorships are voluntary contributions and are not
+      athlete registration or participation fees.
+    </p>
+
+  </div>
+
+</section>
+
+
+<!-- MORE WAYS TO MAKE A DIFFERENCE -->
+
+<section class="other-support">
+
+  <div class="container">
+
+    <div class="section-heading">
+
+      <span class="eyebrow">
+        Generosity Comes in Many Forms
+      </span>
+
+      <h2>More Ways to Make a Difference</h2>
+
+      <p>
+        Financial sponsorship is not the only way to support
+        our mission. Donations of equipment, products, and
+        professional services can make an incredible difference.
+      </p>
+
+    </div>
+
+    <div class="support-grid">
+
+      <article class="support-card">
+
+        <div class="support-symbol" aria-hidden="true">✦</div>
+
+        <h3>Equipment Donations</h3>
+
+        <p>
+          Athletic shoes, training hurdles, starting blocks,
+          resistance bands, uniforms, and other sporting equipment
+          help provide our athletes with the resources they need
+          to succeed.
+        </p>
+
+      </article>
+
+      <article class="support-card">
+
+        <div class="support-symbol" aria-hidden="true">☆</div>
+
+        <h3>In-Kind Partnerships</h3>
+
+        <p>
+          Businesses can support our program through donated
+          products, printing, professional services, supplies,
+          or other resources that benefit our athletes.
+          Recognition opportunities are available.
+        </p>
+
+      </article>
+
+      <article class="support-card">
+
+        <div class="support-symbol" aria-hidden="true">♡</div>
+
+        <h3>Individual Donations</h3>
+
+        <p>
+          You don't have to own a business to make a difference.
+          Individual contributions of any amount help us create
+          more opportunities for young athletes in El Paso.
+        </p>
+
+      </article>
+
+    </div>
+
+    <div class="actions no-print">
+
+      <a href="./donate.html" class="button button-pink">
+        ✦ Support Our Mission ✦
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- HOW TO BECOME A PARTNER -->
+
+<section>
+
+  <div class="container">
+
+    <div class="section-heading">
+
+      <span class="eyebrow">Let's Work Together</span>
+
+      <h2>Becoming a Partner Is Simple</h2>
+
+    </div>
+
+    <div class="partner-steps">
+
+      <article class="partner-step">
+
+        <div class="step-number">1</div>
+
+        <h3>Choose Your Partnership</h3>
+
+        <p>
+          Select a sponsorship opportunity or contact us
+          to discuss other ways your business can contribute.
+        </p>
+
+      </article>
+
+      <article class="partner-step">
+
+        <div class="step-number">2</div>
+
+        <h3>Connect With Us</h3>
+
+        <p>
+          Send us your business information and logo.
+          We'll discuss your partnership and coordinate
+          the next steps.
+        </p>
+
+      </article>
+
+      <article class="partner-step">
+
+        <div class="step-number">3</div>
+
+        <h3>Make an Impact</h3>
+
+        <p>
+          We'll confirm your contribution and coordinate
+          recognition according to your sponsorship
+          or partnership agreement.
+        </p>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact-section" id="contact">
+
+  <div class="container">
+
+    <span class="eyebrow">
+      Building a Stronger Community Together
+    </span>
+
+    <h2>
+      Their Dreams.
+      <span>Our Shared Opportunity.</span>
+    </h2>
+
+    <p class="contact-intro">
+      We would be honored to partner with your business
+      or organization. Together, we can create lasting
+      opportunities for young athletes and help build
+      a stronger, healthier El Paso community.
+    </p>
+
+    <div class="contact-details">
+
+      <strong>Coach Marrissa Cammisa</strong>
+
+      <p>Founder &amp; Head Coach</p>
+
+      <a href="mailto:suncitysprinters@yahoo.com">
+        suncitysprinters@yahoo.com
+      </a>
+
+      <a href="tel:+19158310221">
+        (915) 831-0221
+      </a>
+
+    </div>
+
+    <div class="actions no-print">
+
+      <a
+        href="mailto:suncitysprinters@yahoo.com?subject=Community%20Partnership%20Inquiry"
+        class="button button-gold"
+      >
+        ✦ Become a Community Partner ✦
+      </a>
+
+      <a
+        href="./index.html"
+        class="button contact-outline"
+      >
+        Back to Website
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- NONPROFIT DOCUMENTATION -->
+
+<section class="nonprofit-section">
+
+  <div class="container">
+
+    <div class="nonprofit-details">
+
+      <p>
+
+        <strong>
+          Sun City Sprinters is a 501(c)(3)
+          nonprofit organization.
+        </strong>
+
+        Contributions may be tax-deductible to the extent
+        allowed by law. The deductible amount may depend
+        on the value of any goods or services received
+        in exchange for a contribution.
+
+      </p>
+
+      <p>
+        Donation acknowledgments, invoices, W-9 forms,
+        nonprofit documentation, and corporate payment
+        instructions are available upon request, as appropriate.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer class="site-footer">
+
+  <div class="container">
+
+    <p>
+      <strong>Sun City Sprinters</strong>
+      • El Paso, Texas • 501(c)(3) Nonprofit
+    </p>
+
+    <p style="margin-top: 6px;">
+      Developing Athletes.
+      Building Confidence.
+      Creating Opportunity.
+    </p>
+
+  </div>
+
+</footer>
+
 </body>
 </html>
