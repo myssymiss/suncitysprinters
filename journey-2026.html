@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>2026 — The Year We Became Something Bigger | Sun City Sprinters</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;600;800&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+
+:root {
+  --berry: #79083f;
+  --deep: #3b0828;
+  --pink: #ec4899;
+  --gold: #ffe397;
+  --cream: #fffaf4;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--deep);
+  font-family: 'DM Sans', sans-serif;
+}
+
+a {
+  color: inherit;
+}
+
+header {
+  background: var(--deep);
+  color: white;
+  padding: 18px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+header a {
+  text-decoration: none;
+}
+
+header strong {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 26px;
+  letter-spacing: 2px;
+}
+
+header span {
+  color: var(--gold);
+}
+
+.pill {
+  display: inline-block;
+  border: 1px solid currentColor;
+  border-radius: 40px;
+  padding: 12px 20px;
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 12px;
+}
+
+.hero {
+  text-align: center;
+  color: white;
+  padding: 80px 20px;
+  background:
+    radial-gradient(circle at 15% 15%, #ffcb7770, transparent 28%),
+    radial-gradient(circle at 85% 70%, #ff8bc980, transparent 32%),
+    linear-gradient(135deg, #65043a, #c21875, #ef559e);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero:before,
+.hero:after {
+  content: '✦';
+  position: absolute;
+  color: #ffe39780;
+  font-size: 100px;
+  pointer-events: none;
+}
+
+.hero:before {
+  left: 5%;
+  top: 12%;
+}
+
+.hero:after {
+  right: 5%;
+  bottom: 20%;
+}
+
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: .24em;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: #b12c70;
+}
+
+.hero .eyebrow {
+  color: var(--gold);
+}
+
+.year {
+  font: clamp(120px, 27vw, 320px)/.9 'Bebas Neue', sans-serif;
+  color: var(--gold);
+  background: linear-gradient(135deg, #fff8e5, #efc45f, #fff4ce);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin: 22px 0 0;
+}
+
+h1, h2, h3 {
+  font-family: 'Bebas Neue', sans-serif;
+  letter-spacing: .035em;
+  font-weight: 400;
+  margin: 0;
+}
+
+h1 {
+  font-size: clamp(48px, 8vw, 95px);
+  line-height: 1;
+}
+
+h2 {
+  font-size: clamp(40px, 6vw, 70px);
+  line-height: 1;
+  color: var(--berry);
+}
+
+.script {
+  font: clamp(30px, 5vw, 52px)/1.2 'Great Vibes', cursive;
+  color: var(--gold);
+  margin: 16px 0;
+}
+
+.hero p, .copy {
+  max-width: 740px;
+  margin: 20px auto;
+  line-height: 1.85;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  max-width: 760px;
+  margin: 40px auto 25px;
+  border-top: 1px solid #ffffff66;
+  padding-top: 25px;
+  gap: 12px;
+}
+
+.stats b {
+  display: block;
+  font: clamp(40px, 7vw, 78px)/1 'Bebas Neue';
+  color: var(--gold);
+}
+
+.stats span {
+  font-size: 13px;
+}
+
+.chapnav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #fffaf4f5;
+  border-bottom: 1px solid #edc5d8;
+  display: flex;
+  overflow: auto;
+  justify-content: safe center;
+  gap: 20px;
+  padding: 16px;
+}
+
+.chapnav a {
+  white-space: nowrap;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--berry);
+  text-transform: uppercase;
+}
+
+.wrap {
+  max-width: 1120px;
+  margin: auto;
+  padding: 75px 24px;
+}
+
+.center {
+  text-align: center;
+}
+
+.growth {
+  background: #fff0f7;
+}
+
+.bars {
+  max-width: 720px;
+  margin: 35px auto;
+}
+
+.barrow {
+  display: grid;
+  grid-template-columns: 65px 1fr 45px;
+  align-items: center;
+  gap: 12px;
+  margin: 20px 0;
+  font-weight: 800;
+}
+
+.rail {
+  background: #f2d9e6;
+  border-radius: 30px;
+  height: 28px;
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  width: var(--w);
+  background: linear-gradient(90deg, #b51869, #ef65ac, #eac15d);
+  border-radius: 30px;
+  transform-origin: left;
+  animation: grow 1.5s ease both;
+}
+
+@keyframes grow {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+.chapter:nth-child(even) {
+  background: #fff0f7;
+}
+
+.chapterhead {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.num {
+  font: 80px/1 'Bebas Neue';
+  color: #e6a5c8;
+}
+
+.chapter .copy {
+  margin: 18px 0 28px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.photo {
+  margin: 0;
+  background: white;
+  border: 7px solid white;
+  border-radius: 10px;
+  box-shadow: 0 12px 30px #79083f18;
+  overflow: hidden;
+}
+
+.photo:nth-child(2) {
+  transform: rotate(1.5deg);
+}
+
+.photo:nth-child(1) {
+  transform: rotate(-1deg);
+}
+
+.photo img {
+  display: block;
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  cursor: zoom-in;
+}
+
+.placeholder {
+  height: 240px;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  background: linear-gradient(145deg, #fce4f0, #fff5df);
+  color: #9b5075;
+  padding: 15px;
+}
+
+.placeholder b {
+  font-size: 35px;
+  color: #d0a34b;
+}
+
+.photo figcaption {
+  padding: 12px;
+  font-size: 12px;
+  color: #79083f;
+  font-weight: 600;
+}
+
+.quote {
+  background: var(--deep);
+  color: white;
+  text-align: center;
+  padding: 65px 20px;
+  font: clamp(30px, 5vw, 58px)/1.15 'Bebas Neue';
+}
+
+.quote span {
+  color: var(--gold);
+}
+
+.letter {
+  max-width: 780px;
+  margin: 30px auto;
+  background: white;
+  border: 1px solid #efd1e1;
+  padding: clamp(24px, 5vw, 55px);
+  box-shadow: 0 12px 40px #79083f12;
+  line-height: 1.9;
+  text-align: left;
+}
+
+.signature {
+  font: 36px 'Great Vibes', cursive;
+  color: var(--berry);
+}
+
+footer {
+  background: var(--deep);
+  color: #f4c9df;
+  text-align: center;
+  padding: 30px;
+  font-size: 12px;
+}
+
+dialog {
+  border: 0;
+  background: transparent;
+  color: white;
+  max-width: 95vw;
+  max-height: 95vh;
+}
+
+dialog::backdrop {
+  background: #210417ed;
+}
+
+dialog img {
+  max-width: 85vw;
+  max-height: 80vh;
+  object-fit: contain;
+}
+
+dialog button {
+  display: block;
+  margin: 0 0 10px auto;
+  background: white;
+  border: 0;
+  border-radius: 20px;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+@media(max-width: 650px) {
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .photo {
+    transform: none !important;
+  }
+
+  .wrap {
+    padding: 55px 20px;
+  }
+
+  .hero {
+    padding: 65px 15px;
+  }
+
+  .hero:before,
+  .hero:after {
+    font-size: 45px;
+  }
+
+  .num {
+    font-size: 55px;
+  }
+
+  header strong {
+    font-size: 20px;
+  }
+}
+
+@media(prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+  <a href="index.html">
+    <strong>SUN CITY <span>SPRINTERS</span></strong>
+  </a>
+
+  <a class="pill" href="our-journey.html">
+    ← Our Journey
+  </a>
+</header>
+
+<main>
+
+<!-- YEARBOOK COVER -->
+
+<section class="hero">
+
+  <div class="eyebrow">
+    ✦ Sun City Sprinters • Volume III ✦
+  </div>
+
+  <div class="year">2026</div>
+
+  <h1>The Year We Became Something Bigger</h1>
+
+  <div class="script">
+    A season that became a legacy.
+  </div>
+
+  <p>
+    What began with five young athletes and a dream has grown
+    into a family of fifty. From the first practice to the
+    national stage in California, this season was about courage,
+    discipline, friendship and becoming stronger together.
+  </p>
+
+  <div class="stats">
+
+    <div>
+      <b>50</b>
+      <span>Athletes</span>
+    </div>
+
+    <div>
+      <b>19</b>
+      <span>National Qualifiers</span>
+    </div>
+
+    <div>
+      <b>10×</b>
+      <span>Growth Since 2024</span>
+    </div>
+
+  </div>
+
+  <a class="pill" href="#growth">
+    Open the yearbook ↓
+  </a>
+
+</section>
+
+<!-- CHAPTER NAVIGATION -->
+
+<nav class="chapnav">
+  <a href="#growth">Our Growth</a>
+  <a href="#practice">Training</a>
+  <a href="#little">Little Feet</a>
+  <a href="#races">Race Days</a>
+  <a href="#dream">Dream Team</a>
+  <a href="#lights">Stadium Lights</a>
+  <a href="#border">Border</a>
+  <a href="#regionals">Regionals</a>
+  <a href="#nationals">Nationals</a>
+  <a href="#memories">Memories</a>
+  <a href="#community">Our Community</a>
+  <a href="#coach">Coach's Letter</a>
+</nav>
+
+<!-- TEAM GROWTH -->
+
+<section class="growth" id="growth">
+
+  <div class="wrap center">
+
+    <div class="eyebrow">
+      Small beginnings • Extraordinary strides
+    </div>
+
+    <h2>Look How Far We've Come</h2>
+
+    <p class="copy">
+      One dream. Three seasons. A growing family.
+    </p>
+
+    <div class="bars">
+
+      <div class="barrow">
+        <span>2024</span>
+        <div class="rail">
+          <div class="fill" style="--w:10%"></div>
+        </div>
+        <span>5</span>
+      </div>
+
+      <div class="barrow">
+        <span>2025</span>
+        <div class="rail">
+          <div class="fill" style="--w:30%"></div>
+        </div>
+        <span>15</span>
+      </div>
+
+      <div class="barrow">
+        <span>2026</span>
+        <div class="rail">
+          <div class="fill" style="--w:100%"></div>
+        </div>
+        <span>50</span>
+      </div>
+
+    </div>
+
+    <p>
+      Fifty athletes. Fifty individual stories.
+      One extraordinary family.
+    </p>
+
+  </div>
+
+</section>
+
+<!-- PHOTO CHAPTERS -->
+
+<div id="chapters"></div>
+
+<section class="quote">
+  We didn't just run.
+  <span>We rose together.</span>
+</section>
+
+<!-- COACH'S LETTER -->
+
+<section id="coach" class="wrap center">
+
+  <div class="eyebrow">From the heart</div>
+
+  <h2>A Letter from Coach</h2>
+
+  <div class="letter">
+
+    <p>To my athletes and their families,</p>
+
+    <p>
+      Thank you for being part of this journey.
+      Every practice, every race, every moment of courage
+      and every small victory matters. I am proud of the
+      work you put in and the people you are becoming,
+      both on and off the track.
+    </p>
+
+    <p>
+      Thank you for believing in Sun City Sprinters
+      and helping us build something bigger than ourselves.
+    </p>
+
+    <p class="signature">Coach Marrissa</p>
+
+  </div>
+
+</section>
+
+<!-- FINAL PAGE -->
+
+<section class="hero">
+
+  <div class="eyebrow">Until next season</div>
+
+  <h2 style="color:white">
+    The Story Continues
+  </h2>
+
+  <div class="script">
+    Here's to 2027.
+  </div>
+
+  <a class="pill" href="our-journey.html">
+    ← Back to the Yearbook Collection
+  </a>
+
+</section>
+
+</main>
+
+<footer>
+  © Sun City Sprinters Youth Track &amp; Field Club
+  • Built with heart in El Paso, Texas
+</footer>
+
+<!-- FULL SCREEN PHOTO VIEWER -->
+
+<dialog id="viewer">
+  <button aria-label="Close photo">Close ×</button>
+  <img alt="Expanded yearbook photo">
+</dialog>
+
+<script>
+
+const chapters = [
+
+  {
+    id: "practice",
+    title: "Behind the Finish Line",
+    k: "Training & preparation",
+    copy: "Every stride begins with showing up.",
+    photos: [
+      "p2026-10.jpg",
+      "p2026-45.jpg",
+      "p2026-26.jpg"
+    ]
+  },
+
+  {
+    id: "little",
+    title: "Little Feet, Big Dreams",
+    k: "Our youngest athletes",
+    copy: "Big dreams begin with little steps.",
+    photos: [
+      "p2026-20.jpg",
+      "p2026-23.jpg",
+      "p2026-36.jpg",
+      "p2026-46.jpg",
+      "p2026-54.jpg",
+      "p2026-59.jpg"
+    ]
+  },
+
+  {
+    id: "races",
+    title: "Built for This",
+    k: "Race days & personal victories",
+    copy: "Every finish line tells a story of courage and progress.",
+    photos: [
+      "p2026-47.jpg",
+      "p2026-48.jpg",
+      "p2026-49.jpg",
+      "p2026-50.jpg",
+      "p2026-57.jpg",
+      "p2026-58.jpg",
+      "p2026-60.jpg",
+      "p2026-62.jpg",
+      "p2026-63.jpg",
+      "p2026-64.jpg",
+      "p2026-65.jpg"
+    ]
+  },
+
+  {
+    id: "dream",
+    title: "The Dream Team",
+    k: "Together we shine",
+    copy: "Four teammates, one shared spirit.",
+    photos: [
+      "p2026-55.jpg",
+      "p2026-06.jpg",
+      "p2026-17.jpg",
+      "p2026-28.jpg",
+      "p2026-29.jpg",
+      "p2026-31.jpg",
+      "p2026-37.jpg"
+    ]
+  },
+
+  {
+    id: "lights",
+    title: "Under the Stadium Lights",
+    k: "Moments of unity",
+    copy: "The moments between races matter just as much as the races themselves.",
+    photos: [
+      "p2026-14.jpg",
+      "p2026-56.jpg",
+      "p2026-61.jpg"
+    ]
+  },
+
+  {
+    id: "border",
+    title: "Border Championships",
+    k: "Home track pride",
+    copy: "Representing El Paso with pride.",
+    photos: []
+  },
+
+  {
+    id: "regionals",
+    title: "The Road to Nationals",
+    k: "Regionals",
+    copy: "Nineteen athletes qualified for the Junior Olympic National Championships.",
+    photos: []
+  },
+
+  {
+    id: "nationals",
+    title: "California, Here We Come",
+    k: "Junior Olympic Nationals",
+    copy: "Taking our Sun City spirit to the national stage.",
+    photos: []
+  },
+
+  {
+    id: "memories",
+    title: "Beyond the Finish Line",
+    k: "Friendships & team memories",
+    copy: "The friendships and memories that make this journey unforgettable.",
+    photos: [
+      "p2026-07.jpg",
+      "p2026-08.jpg",
+      "p2026-09.jpg",
+      "p2026-11.jpg",
+      "p2026-12.jpg",
+      "p2026-13.jpg",
+      "p2026-15.jpg",
+      "p2026-16.jpg",
+      "p2026-18.jpg",
+      "p2026-19.jpg",
+      "p2026-21.jpg",
+      "p2026-22.jpg",
+      "p2026-24.jpg",
+      "p2026-25.jpg",
+      "p2026-27.jpg",
+      "p2026-30.jpg",
+      "p2026-32.jpg",
+      "p2026-33.jpg",
+      "p2026-34.jpg",
+      "p2026-35.jpg",
+      "p2026-38.jpg",
+      "p2026-39.jpg",
+      "p2026-40.jpg",
+      "p2026-41.jpg",
+      "p2026-42.jpg",
+      "p2026-43.jpg",
+      "p2026-44.jpg",
+      "p2026-51.jpg",
+      "p2026-52.jpg",
+      "p2026-53.jpg"
+    ]
+  },
+
+  {
+    id: "community",
+    title: "Giving Back & Growing Together",
+    k: "Our community",
+    copy: "Celebrating everyone who helps create opportunities for our athletes.",
+    photos: []
+  }
+
+];
+
+const root = document.querySelector('#chapters');
+const viewer = document.querySelector('#viewer');
+
+viewer.querySelector('button').onclick = () => viewer.close();
+
+viewer.addEventListener('click', e => {
+  if (e.target === viewer) {
+    viewer.close();
+  }
+});
+
+chapters.forEach((c, i) => {
+
+  const s = document.createElement('section');
+
+  s.className = 'chapter';
+  s.id = c.id;
+
+  s.innerHTML = `
+    <div class="wrap">
+
+      <div class="chapterhead">
+
+        <div class="num">
+          ${String(i + 1).padStart(2, '0')}
+        </div>
+
+        <div>
+          <div class="eyebrow">${c.k}</div>
+          <h2>${c.title}</h2>
+        </div>
+
+      </div>
+
+      <p class="copy">${c.copy}</p>
+
+      <div class="gallery"></div>
+
+    </div>
+  `;
+
+  const g = s.querySelector('.gallery');
+
+  if (!c.photos.length) {
+
+    for (let j = 0; j < 3; j++) {
+
+      const f = document.createElement('figure');
+
+      f.className = 'photo';
+
+      f.innerHTML = `
+        <div class="placeholder">
+          <b>✦</b>
+          <span>More memories coming soon</span>
+        </div>
+      `;
+
+      g.append(f);
+
+    }
+
+  } else {
+
+    c.photos.forEach(src => {
+
+      const f = document.createElement('figure');
+
+      f.className = 'photo';
+
+      const img = document.createElement('img');
+
+      img.src = src;
+      img.alt = c.title + ' — Sun City Sprinters 2026';
+      img.loading = 'lazy';
+      img.tabIndex = 0;
+
+      const open = () => {
+        viewer.querySelector('img').src = img.src;
+        viewer.showModal();
+      };
+
+      img.onclick = open;
+
+      img.onkeydown = e => {
+        if (e.key === 'Enter') {
+          open();
+        }
+      };
+
+      f.append(img);
+      g.append(f);
+
+    });
+
+  }
+
+  root.append(s);
+
+});
+
+</script>
+
+</body>
+</html>
